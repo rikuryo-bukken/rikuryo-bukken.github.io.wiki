@@ -9,3 +9,21 @@
 ## ファイル構成
 
 [ファイル構成](FileStructure)
+
+- [サイト全体に関係するファイル](TopFiles)
+    - [default.cssの説明](DefaultCss)
+    - [format.cssの説明](FormatCss)
+
+## 新たに期のページを作成するとき
+
+[期のページを作成する方法](AddNewGradePage)
+
+- [期のページの例](GradePageExample)
+- [学年ごとページ一覧の編集方法](EditGradeListPage)
+
+## 新たにゲームのページを作成するとき
+
+[ゲームのページを作成する方法](AddNewGamePage)
+
+- [ゲーム集の編集方法](EditGameListPage)
+- [ゲームのページの例](GamePageExample)

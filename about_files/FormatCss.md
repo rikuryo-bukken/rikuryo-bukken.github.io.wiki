@@ -1,5 +1,7 @@
 # /format.css の説明
 
+このファイルをページで読み込むと、ページの右側（画面の幅が小さいスマホなどでは下）にサイドバーを設置し、角が丸い四角で縁取るなどのデザインが可能。
+
 ```css
 body {
     margin: 0;
@@ -42,7 +44,12 @@ body {
     margin-top: 0;
     margin-bottom: 10%;
     list-style: none;
+    padding: 0.1px 0;
     padding-left: 0;
+}
+
+#pager ul li {
+    margin: 7px 0;
 }
 
 #pager ul li a {
