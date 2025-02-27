@@ -39,3 +39,20 @@
     ├── index.html (/default.css /sitemap/style.css)
     └── style.css
 ```
+
+## サイト全体に関係するファイル
+
+```
+.
+├── README.md
+│
+├── favicon.ico
+├── bukken_logo.webp
+│
+├── default.css
+├── format.css
+├── styleForGame.css
+│
+└── robots.txt
+```
+[ファイルについての説明](TopFiles)
