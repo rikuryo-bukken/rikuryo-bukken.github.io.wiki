@@ -72,3 +72,5 @@ buttonタグ、inputタグ、textareaタグでは、最初の設定のままで�
 ### background-color
 
 要素をフルスクリーンで表示したとき、デフォルトでは背景が黒色になるので、白色に設定している。
+
+[ファイル構造に戻る](FileStructure)

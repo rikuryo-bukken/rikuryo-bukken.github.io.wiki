@@ -23,9 +23,8 @@
 ├── _config.yml
 │
 ├── works
-│   ├── 138_num.png
-│   ├── 139_num.png
-│   ├── bukken_logo.png
+│   ├── images
+│   │   └── bukken_logo.webp
 │   ├── index.html (/default.css /format.css /works/style.css)
 │   └── style.css
 │
@@ -39,6 +38,8 @@
     ├── index.html (/default.css /sitemap/style.css)
     └── style.css
 ```
+
+主要なファイル以外は省略している。
 
 ## サイト全体に関係するファイル
 
