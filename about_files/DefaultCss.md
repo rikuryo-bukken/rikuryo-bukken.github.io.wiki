@@ -4,6 +4,7 @@
 body {
     font-family: 'Noto Sans JP', 'BIZ UDGothic', 'メイリオ', 'Meiryo', 'Meiryo UI', sans-serif;
     color: #333333;
+    line-height: 1.5;
 }
 
 :root {
@@ -42,6 +43,12 @@ button, details summary {
 文字色を設定する。
 
 文字色は真っ黒ではなく、少し薄い色を用いることが推奨されている。ファイルでは`#333333`を指定している。
+
+### line-height
+
+行間を設定する。
+
+狭すぎると読みづらくなる。デフォルトよりはやや広めかもしれない。
 
 ## :root
 
