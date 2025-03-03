@@ -11,19 +11,19 @@
     <input type="radio" name="grades" id="{grade}" value="{grade}" checked>
     <label for="{grade}">{grade}期</label>
     <div>
-        <h2>{grade}期</h2>
         <section>
-            <p>{紹介文を入力}</p>
+            <h2>{grade}期</h2>
+            {紹介文を入力}
+            <a class="to_nextPage" href="/{grade}/">
+                <p>Go to Page</p>
+            </a>
+            <img src="./images/bukken_logo.webp" alt="">
         </section>
-        <a class="to_nextPage" href="/{grade}/">
-            <p>Go to Page</p>
-        </a>
-        <img src="./images/bukken_logo.webp" alt="">
     </div>
 </div>
 ```
 
-`{grade}`には卒業期の番号を、{紹介文を入力}があるsectionタグには紹介文を記述する。紹介文は、この後も適宜更新すること。
+`{grade}`には卒業期の番号を、{紹介文を入力}がある部分には紹介文を記述する。段落ごとにpタグで区切ること。紹介文は、この後も適宜更新すること。
 
 また、imgのsrc属性は期の画像のパスを設定する。期の画像はimagesフォルダの中に入れ、ファイル名は卒業期の番号から始めること。
 
