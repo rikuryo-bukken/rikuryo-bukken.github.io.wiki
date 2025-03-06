@@ -29,6 +29,8 @@
 │   └── style.css
 │
 ├── games
+│   ├── images
+│   │   └── ...
 │   ├── index.html (/default.css /format.css /games/style.css)
 │   ├── style.css
 │   ├── OGP_image.jpg
@@ -91,6 +93,8 @@ imagesフォルダには期ごとのイメージ画像が入る。イメージ�
 ```
 .
 └── games
+    ├── images
+    │   └── ...
     ├── index.html (/default.css /format.css /games/style.css)
     ├── style.css
     ├── OGP_image.jpg

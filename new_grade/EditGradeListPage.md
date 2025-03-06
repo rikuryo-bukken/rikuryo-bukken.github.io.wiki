@@ -8,9 +8,9 @@
 
 ```html
 <div>
-    <input type="radio" name="grades" id="{grade}" value="{grade}" checked>
+    <input type="radio" name="grades" id="{grade}" value="{grade}" aria-controls="{grade}_content" checked>
     <label for="{grade}">{grade}期</label>
-    <div>
+    <div id="{grade}_content">
         <section>
             <h2>{grade}期</h2>
             {紹介文を入力}

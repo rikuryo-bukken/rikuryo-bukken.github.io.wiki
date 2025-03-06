@@ -8,6 +8,7 @@
 
 ```html
 <dt>{game title}</dt>
+<dd><a href="/{grade}/{new_game}" aria-label="ゲームをプレイ"><img src="images/{grade}/{new_game}.webp" alt="レーシングゲームのプレイ画面"></a></dd>
 <dd>ゲームの説明</dd>
 <dd class="weak">ゲーム制作についてなど追加の説明があれば</dd>
 <dd>推奨環境などあれば</dd>
@@ -15,5 +16,7 @@
 ```
 
 `{game title}`にはゲームのタイトルを、ddタグは適宜追加したり削除したりしながらゲームの説明を、aタグの`/{grade}/{new_game}`にはゲームのページへのリンクをそれぞれ入力する。
+
+また、ゲームのプレイ画面などを表示する場合は、1つ目のddタグの`images/{grade}/{new_game}.webp`の部分に画像へのパスを入力する。画像を表示しない場合はこのddタグは削除する。
 
 [ゲームのページを作成する方法に戻る](AddNewGamePage)
