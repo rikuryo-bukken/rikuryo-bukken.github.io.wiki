@@ -34,7 +34,7 @@ sourceフォルダにはunityでwebGLとしてビルドして生成されたフ�
 </head>
 <body>
     <div id="game">
-        <button id="fullscreen_game">ゲームをフルスクリーンで表示</button>
+        <button id="fullscreen_game">ゲームをフルスクリーンで表示（ゲームが再読み込みされます）</button>
         <iframe id="game_frame" src="./source/index.html" title="{game title}"></iframe>
     </div>
     <nav id="pager">
