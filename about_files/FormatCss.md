@@ -26,7 +26,7 @@ body {
 #contents {
     margin: 2% 3%;
     padding: 3em;
-    background-color: rgb(220, 255, 255);
+    background-color: #dcffff;
     border-radius: 20px;
 }
 
@@ -46,6 +46,9 @@ body {
     list-style: none;
     padding: 0.1px 0;
     padding-left: 0;
+}
+#pager ul:last-child {
+    margin-bottom: 0;
 }
 
 #pager ul li {
@@ -84,6 +87,10 @@ body {
     }
     #pager {
         height: auto;
+        padding: 1.2em 2em;
+    }
+    #pager ul {
+        margin-bottom: 15px;
     }
 
     #contents {
@@ -113,9 +120,9 @@ default.cssとは違い、細かい説明はしない。
 ```html
 <body>
     <div id="main_contents">
-        <div id="contents">
+        <main id="contents">
             ＜ページの内容＞
-        </div>
+        </main>
     </div>
     <div id="sub_contents">
         <nav id="pager">
@@ -131,6 +138,8 @@ default.cssとは違い、細かい説明はしない。
 ```
 
 ページの内容が記述されるのは＜ページの内容＞の部分である。
+
+mainタグのかわりにdivタグを用いてもよい。ただし、`id="contents"`は変更しないこと。
 
 id属性がpagerのタグ内には、ulタグを追加しても削除してもよい。基本的には、1つ目のulタグにはパンくずリスト（記述の仕方は138期のページなどを参考のこと）を、2つ目のulタグにはサイトマップを記述する。なお、ulタグ以外を追加するのは不可である。
 

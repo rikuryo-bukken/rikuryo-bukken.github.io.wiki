@@ -54,7 +54,7 @@ button, details summary {
 
 ### interpolate-size
 
-これをallow-keywordsに設定すると、transitionなどで内在サイズ（Intrinsic size）やパーセント値を用いたアニメーションができる。（内在サイズはautoなど。）
+これをallow-keywordsに設定すると、transitionなどで内在サイズ（Intrinsic size）やパーセント値を用いたアニメーションができる。（内在サイズは`auto`など。）
 
 2025年2月現在、主要なブラウザーでも対応していないところがあるので、使用する際には注意。
 
