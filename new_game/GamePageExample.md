@@ -28,7 +28,7 @@ sourceフォルダにはunityでwebGLとしてビルドして生成されたフ�
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{game title} | {grade}期 | 北野高校物理研究部</title>
     <link rel="icon" href="/favicon.ico">
-    <meta name="description" content="北野高校物理研究部{grade}期が制作した{game title}です。このページでプレイできます。">
+    <meta name="description" content="北野高校物理研究部{grade}期が制作した{game title}です。このページでプレイできます。物理研究部は、ゲーム制作など、プログラミングを中心に、情報に関連する制作を自由に行っています。">
     <link rel="stylesheet" href="./../default.css">
     <link rel="stylesheet" href="./style.css">
 </head>
@@ -42,6 +42,9 @@ sourceフォルダにはunityでwebGLとしてビルドして生成されたフ�
             <li><a href="/">トップページ</a></li>
             <li><a href="/works/">期ごと一覧</a></li>
             <li><a href="/{grade}/">{grade}期</a></li>
+        </ul>
+        <ul>
+            <li><a href="/games/">ゲーム集</a></li>
         </ul>
         <ul>
             <li><a href="/sitemap/">サイトマップ</a></li>
@@ -59,8 +62,9 @@ sourceフォルダにはunityでwebGLとしてビルドして生成されたフ�
 
 ```css
 body {
-    font-family: 'Noto Sans JP', 'BIZ UDGothic', sans-serif;
+    font-family: 'Noto Sans JP', 'BIZ UDGothic', 'メイリオ', 'Meiryo', 'Meiryo UI', sans-serif;
     color: #333333;
+    line-height: 1.5;
 }
 
 #game {
@@ -85,6 +89,7 @@ body {
     width: 100%;
     height: 100vh;
     padding: 10% 2em;
+    overflow: auto;
 }
 
 #pager ul {
@@ -95,6 +100,9 @@ body {
     list-style: none;
     padding: 0.1px 0;
     padding-left: 0;
+}
+#pager ul:last-child {
+    margin-bottom: 0;
 }
 
 #pager ul li {
@@ -130,6 +138,14 @@ html {
     body {
         display: flex;
         flex-direction: column;
+    }
+    #pager {
+        flex: initial;
+        height: auto;
+        padding: 1.2em 2em;
+    }
+    #pager ul {
+        margin-bottom: 15px;
     }
 }
 ```
