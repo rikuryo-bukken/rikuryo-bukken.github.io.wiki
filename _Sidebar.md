@@ -3,6 +3,7 @@
         - [サイト全体に関係するファイル](TopFiles)
             - [default.cssの説明](DefaultCss)
             - [format.cssの説明](FormatCss)
+            - [ファビコンについて](Favicon)
     - [期のページを作成する方法](AddNewGradePage)
         - [期のページの例](GradePageExample)
         - [学年ごとページ一覧の編集方法](EditGradeListPage)
