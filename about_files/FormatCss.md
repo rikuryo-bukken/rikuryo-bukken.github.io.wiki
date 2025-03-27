@@ -21,6 +21,8 @@ body {
     position: sticky;
     top: 0;
     z-index: 2;
+
+    background-color: darkcyan;
 }
 
 #contents {
@@ -31,7 +33,7 @@ body {
 }
 
 #pager {
-    background-color: darkcyan;
+    background-color: inherit;
     box-sizing: border-box;
     width: 100%;
     height: 100vh;
