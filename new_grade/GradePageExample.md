@@ -241,18 +241,20 @@ body {
     overflow: hidden;
 }
 
-#contents li details .toggleButton:hover {
-    background-color: rgb(141, 235, 238);
-    color: #000000;
-    transition: 0.2s 0s all;
-    transition-timing-function: ease-in;
-}
+@media (hover: hover) {
+    #contents li details .toggleButton:hover {
+        background-color: rgb(141, 235, 238);
+        color: #000000;
+        transition: 0.2s 0s all;
+        transition-timing-function: ease-in;
+    }
 
-#contents li details[open] .toggleButton:hover {
-    background-color: #517C8A;
-    color: #fff;
-    transition: 0.2s 0s all;
-    transition-timing-function: ease-in;
+    #contents li details[open] .toggleButton:hover {
+        background-color: #517C8A;
+        color: #ffffff;
+        transition: 0.2s 0s all;
+        transition-timing-function: ease-in;
+    }
 }
 
 #contents li details {
@@ -262,7 +264,7 @@ body {
     border-width: 4px;
     width: 60%;
     height: 3em;
-    border-color: black;
+    border-color: #000000;
     transition: 0.2s 0s height;
     transition-timing-function: ease-in;
 }
@@ -270,7 +272,7 @@ body {
 #contents li details summary {
     border: none;
     text-align: left;
-    color: #fff;
+    color: #ffffff;
     font-size: large;
     padding: 0.7em 4px;
     list-style: none;
@@ -289,7 +291,7 @@ body {
     padding: 0.4em;
     border-width: 4px;
     width: 60%;
-    border-color: black;
+    border-color: #000000;
     transition: 0.2s 0s height;
     transition-timing-function: ease-in;
 }
@@ -311,11 +313,11 @@ body {
 }
 
 #contents li :hover p button {
-    background-color: rgb(141, 235, 238);
+    background-color: #8debee;
 }
 
 #contents li details div {
-    background-color: white;
+    background-color: #ffffff;
     display: flex;
     align-items: stretch;
 }
@@ -345,7 +347,7 @@ body {
 #contents li details div a p {
     font-size: larger;
     text-align: center;
-    color: #333;
+    color: #333333;
 }
 
 #contents li details div a:hover {
@@ -353,7 +355,7 @@ body {
 }
 
 #contents li details div a:hover p {
-    color: #fff;
+    color: #ffffff;
 }
 
 
@@ -391,7 +393,7 @@ details[open] ~ .moving_img img {
 
 .weak {
     font-size: 0.8em;
-    color: gray;
+    color: #808080;
 }
 
 
@@ -412,7 +414,7 @@ details[open] ~ .moving_img img {
     }
 
     #contents li details div a {
-        border-top: 2px solid rgba(49, 170, 226, 0.9);
+        border-top: 2px solid #31aae2e6;
     }
 
     .moving_img {
