@@ -14,7 +14,7 @@ new_game
     └── ...
 ```
 
-sourceフォルダにはunityでwebGLとしてビルドして生成されたファイルやフォルダを全て入れる。正しく入れれば、sourceフォルダの直下にindex.htmlがあるはずである。
+sourceフォルダにはUnityでwebGLとしてビルドして生成されたファイルやフォルダを全て入れる。正しく入れれば、sourceフォルダの直下にindex.htmlがあるはずである。
 
 その他のindex.html、style.css、script.jsは、例えば以下のようにする。
 

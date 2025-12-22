@@ -13,6 +13,7 @@
 - [サイト全体に関係するファイル](TopFiles)
     - [default.cssの説明](DefaultCss)
     - [format.cssの説明](FormatCss)
+    - [ファビコンについて](Favicon)
 
 ## 新たに期のページを作成するとき
 
@@ -27,3 +28,4 @@
 
 - [ゲーム集の編集方法](EditGameListPage)
 - [ゲームのページの例](GamePageExample)
+- [Unityのビルド・テスト方法](HowToBuildAndTestGame)

@@ -10,3 +10,4 @@
     - [ゲームのページを作成する方法](AddNewGamePage)
         - [ゲーム集の編集方法](EditGameListPage)
         - [ゲームのページの例](GamePageExample)
+        - [Unityのビルド・テスト方法](HowToBuildAndTestGame)
