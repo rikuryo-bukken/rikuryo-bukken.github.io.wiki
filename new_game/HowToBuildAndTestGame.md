@@ -1,18 +1,6 @@
 # Unityのビルド・テスト方法
 
-Unityで制作したゲームをWebGLとして公開するときの注意点をまとめる。
-
-## トラブルシューティング
-
-ゲームをテストしようとして以下のように表示された場合は、ゲームのテスト方法に誤りがある。[ゲームのテスト方法](#ゲームのテスト方法)を参照すること。
-
-![Failed to download fileと表示されている。](HowToBuildAndTestGame-file.png)
-
-ゲームをテストしたときに以下のように表示された場合は、ゲームのビルド設定を変更する必要がある。[ゲームのビルド方法](#ゲームのビルド方法)を参照すること。
-
-![Unable to parse Buildと表示されている。画像は圧縮形式にBrotliを選択した場合。](HowToBuildAndTestGame-brotli.png)
-
-![Unable to parse Buildと表示されている。画像は圧縮形式にgzipを選択した場合。](HowToBuildAndTestGame-gzip.png)
+Unityで制作したゲームをWebGLとして公開するときの注意点をまとめる。すでにゲームをテストしようとしていて、うまくいっていない場合は、[トラブルシューティング](#トラブルシューティング)を参照。
 
 ## ゲームのビルド方法
 
@@ -39,3 +27,15 @@ Unityで制作したゲームをWebGLとして公開するときの注意点を�
 VSCodeを使用して、拡張機能を用いる方法が最も簡単だろう。拡張機能は、「Live Preview」や「Preview on Web Server」、「Live Server」がある。
 
 [ゲームのページを作成する方法に戻る](AddNewGamePage)
+
+## トラブルシューティング
+
+ゲームをテストしようとして以下のように表示された場合は、ゲームのテスト方法に誤りがある。[ゲームのテスト方法](#ゲームのテスト方法)を参照すること。
+
+![Failed to download fileと表示されている。](HowToBuildAndTestGame-file.png)
+
+ゲームをテストしたときに以下のように表示された場合は、ゲームのビルド設定を変更する必要がある。[ゲームのビルド方法](#ゲームのビルド方法)を参照すること。
+
+![Unable to parse Buildと表示されている。画像は圧縮形式にBrotliを選択した場合。](HowToBuildAndTestGame-brotli.png)
+
+![Unable to parse Buildと表示されている。画像は圧縮形式にgzipを選択した場合。](HowToBuildAndTestGame-gzip.png)

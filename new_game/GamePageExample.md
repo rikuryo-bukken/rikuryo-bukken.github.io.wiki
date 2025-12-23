@@ -1,6 +1,6 @@
 # ゲームのページの例
 
-ゲームのページの例を示す。
+ゲームのページの例を示す。これは、[サイトのテンプレート](https://github.com/rikuryo-bukken/site-template)のgame-exampleフォルダと同じものである。
 
 ## ファイル構造
 
@@ -16,7 +16,9 @@ new_game
 
 sourceフォルダにはUnityでwebGLとしてビルドして生成されたファイルやフォルダを全て入れる。正しく入れれば、sourceフォルダの直下にindex.htmlがあるはずである。
 
-その他のindex.html、style.css、script.jsは、例えば以下のようにする。
+その他のindex.html、style.css、script.jsは、例えば以下のようにする。`{grade}`や`{game title}`は適切なものに置き換えること。
+
+ゲームをフルスクリーンで表示したときにゲームを再読み込みする機能が不要だと判断した場合は、「ゲームをフルスクリーンで表示」ボタンの「（ゲームが再読み込みされます）」という文字を削除し、`<script src="./script.js"></script>`と`script.js`ファイルを削除する。
 
 ## index.html
 
@@ -38,11 +40,11 @@ sourceフォルダにはUnityでwebGLとしてビルドして生成されたフ�
         <iframe id="game_frame" src="./source/index.html" title="{game title}"></iframe>
     </div>
     <nav id="pager">
-        <ul>
+        <ol>
             <li><a href="/">トップページ</a></li>
             <li><a href="/works/">期ごと一覧</a></li>
             <li><a href="/{grade}/">{grade}期</a></li>
-        </ul>
+        </ol>
         <ul>
             <li><a href="/games/">ゲーム集</a></li>
         </ul>
@@ -92,7 +94,7 @@ body {
     overflow: auto;
 }
 
-#pager ul {
+#pager ul, #pager ol {
     background-color: azure;
     border-radius: 10px;
     margin-top: 0;
@@ -101,25 +103,25 @@ body {
     padding: 0.1px 0;
     padding-left: 0;
 }
-#pager ul:last-child {
+#pager ul:last-child, #pager ol:last-child {
     margin-bottom: 0;
 }
 
-#pager ul li {
+#pager ul li, #pager ol li {
     margin: 7px 0;
 }
 
-#pager ul li a {
+#pager ul li a, #pager ol li a {
     padding: 3px 5px;
     text-decoration: none;
 }
-#pager ul li a:link {
+#pager ul li a:link, #pager ol li a:link {
     color: #33007b;
 }
-#pager ul li a:visited {
+#pager ul li a:visited, #pager ol li a:visited {
     color: #33007b;
 }
-#pager ul li a:active {
+#pager ul li a:active, #pager ol li a:active {
     color: #7b0000;
 }
 
@@ -144,7 +146,7 @@ html {
         height: auto;
         padding: 1.2em 2em;
     }
-    #pager ul {
+    #pager ul, #pager ol {
         margin-bottom: 15px;
     }
 }

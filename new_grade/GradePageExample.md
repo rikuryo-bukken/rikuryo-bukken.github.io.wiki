@@ -2,6 +2,8 @@
 
 期のトップページの作成例を以下に説明する。ページ作成の際に参考にしてもよいし、全然違うデザインにしてもよい。
 
+以下に示したサイトの構成は、[サイトのテンプレート（GitHub）](https://github.com/rikuryo-bukken/site-template)にあるので、同じ構成にする場合は利用するとよい。
+
 下部ページを作る際には、[format.css](FormatCss)を用いてデザインが揃ったページを作ることができる。
 
 ## index.html
@@ -44,10 +46,10 @@
     </div>
     <div id="sub_contents">
         <nav id="pager">
-            <ul>
+            <ol>
                 <li><a href="/">トップページ</a></li>
                 <li><a href="/works/">期ごと一覧</a></li>
-            </ul>
+            </ol>
             <ul>
                 <li><a href="/games/">ゲーム集</a></li>
                 <li><a href="/sitemap/">サイトマップ</a></li>
@@ -155,7 +157,7 @@ body {
     padding: 10% 2em;
 }
 
-#pager ul {
+#pager ul, #pager ol {
     background-color: azure;
     border-radius: 10px;
     margin-top: 0;
@@ -164,25 +166,25 @@ body {
     padding: 0.1px 0;
     padding-left: 0;
 }
-#pager ul:last-child {
+#pager ul:last-child, #pager ol:last-child {
     margin-bottom: 0;
 }
 
-#pager ul li {
+#pager ul li, #pager ol li {
     margin: 7px 0;
 }
 
-#pager ul li a {
+#pager ul li a, #pager ol li a {
     padding: 3px 5px;
     text-decoration: none;
 }
-#pager ul li a:link {
+#pager ul li a:link, #pager ol li a:link {
     color: #33007b;
 }
-#pager ul li a:visited {
+#pager ul li a:visited, #pager ol li a:visited {
     color: #33007b;
 }
-#pager ul li a:active {
+#pager ul li a:active, #pager ol li a:active {
     color: #7b0000;
 }
 
@@ -206,7 +208,7 @@ body {
         height: auto;
         padding: 1.2em 2em;
     }
-    #pager ul {
+    #pager ul, #pager ol {
         margin-bottom: 15px;
     }
 
