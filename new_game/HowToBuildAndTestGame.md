@@ -39,3 +39,5 @@ VSCodeを使用して、拡張機能を用いる方法が最も簡単だろう�
 ![Unable to parse Buildと表示されている。画像は圧縮形式にBrotliを選択した場合。](HowToBuildAndTestGame-brotli.png)
 
 ![Unable to parse Buildと表示されている。画像は圧縮形式にgzipを選択した場合。](HowToBuildAndTestGame-gzip.png)
+
+[ゲームのページを作成する方法に戻る](AddNewGamePage)
