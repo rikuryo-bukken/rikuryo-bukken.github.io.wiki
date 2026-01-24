@@ -13,6 +13,7 @@ body {
 
 img {
     object-fit: contain;
+    max-width: 100%;
 }
 
 button, input, textarea {
@@ -63,6 +64,10 @@ button, details summary {
 ### object-fit
 
 ページに画像を挿入し、cssで高さや幅を設定した際、画像のアスペクト比を変更せず、画像全体が表示されるように設定している。
+
+### max-width
+
+画像が画面からはみ出すことがないよう、最大幅を指定している。これにより、画像がはみ出しそうになると、画像が縮小される。
 
 ## button, input, textarea
 

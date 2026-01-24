@@ -15,7 +15,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{grade}期 | 北野高校物理研究部</title>
     <link rel="icon" href="/favicon.ico">
-    <meta name="description" content="北野高校物理研究部{grade}期公式サイトです。当サイトでは、物理研究部{grade}期の活動内容や制作物を公開しています。">
+    <meta name="description" content="北野高校物理研究部{grade}期公式サイトです。当サイトでは、物理研究部{grade}期の活動内容や制作物を公開しています。物理研究部は、ゲーム制作など、プログラミングを中心に、情報に関連する制作を自由に行っています。">
     <link rel="stylesheet" href="./default.css">
     <link rel="stylesheet" href="./format.css">
     <link rel="stylesheet" href="./style.css">
@@ -98,6 +98,7 @@ body {
 
 img {
     object-fit: contain;
+    max-width: 100%;
 }
 
 button, input, textarea {
@@ -237,8 +238,6 @@ ul {
 }
 
 body {
-    min-height: 100vh;
-
     overflow-x: hidden;
 }
 #main_contents {
